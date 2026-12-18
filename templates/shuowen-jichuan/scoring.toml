@@ -1,0 +1,32 @@
+# Harness scoring for the shuowen-jichuan plate.
+#
+# Targets were calibrated against a rendered sample of this template (one body
+# page, 168 px regular-script text). They differ from the harness defaults because this
+# spread is much larger than the classic-threadbound plate: the upper margin contains no
+# ink, the frame occupies a different share of the page, and the center strip carries a
+# vertically stacked title and page number.
+
+[targets]
+"page.dark-ratio" = [0.065, 0.09]
+"center-spine.dark-ratio" = [0.045, 0.08]
+"left-page.dark-ratio" = [0.065, 0.09]
+"right-page.dark-ratio" = [0.065, 0.09]
+"top-band.dark-ratio" = [0.0, 0.005]
+"bottom-band.dark-ratio" = [0.03, 0.075]
+"title-band.dark-ratio" = [0.03, 0.09]
+"pager-band.dark-ratio" = [0.005, 0.03]
+"text-area.dark-ratio" = [0.08, 0.115]
+"border-band.dark-ratio" = [0.02, 0.055]
+"density.balance.left-right" = [0.0, 0.01]
+"density.balance.top-bottom" = [0.0, 0.07]
+"title-band.center-x-offset" = [0.0, 0.01]
+"ornament.anchor-offset.max" = [0.0, 0.15]
+
+[weights]
+penalty = 100
+change_cost = 1
+density_drift = 4
+center_drift = 2
+complexity_cost = 1
+left_right_balance = 6
+top_bottom_balance = 3

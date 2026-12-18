@@ -1,0 +1,24 @@
+[targets]
+"page.dark-ratio" = [0.045, 0.085]
+"center-spine.dark-ratio" = [0.055, 0.09]
+"left-page.dark-ratio" = [0.045, 0.085]
+"right-page.dark-ratio" = [0.045, 0.085]
+"top-band.dark-ratio" = [0.015, 0.09]
+"bottom-band.dark-ratio" = [0.015, 0.09]
+"title-band.dark-ratio" = [0.015, 0.12]
+"pager-band.dark-ratio" = [0.0, 0.06]
+"text-area.dark-ratio" = [0.045, 0.1]
+"border-band.dark-ratio" = [0.01, 0.12]
+"density.balance.left-right" = [0.0, 0.02]
+"density.balance.top-bottom" = [0.0, 0.025]
+"title-band.center-x-offset" = [0.0, 0.08]
+"ornament.anchor-offset.max" = [0.0, 0.2]
+
+[weights]
+penalty = 100
+change_cost = 1
+density_drift = 4
+center_drift = 2
+complexity_cost = 1
+left_right_balance = 6
+top_bottom_balance = 3

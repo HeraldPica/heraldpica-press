@@ -1,0 +1,5 @@
+[preview]
+sample_text = "LumaLeaf Press preview text for vertical layout."
+sample_comment = "Comment preview text."
+pages = 1
+show_guides = true

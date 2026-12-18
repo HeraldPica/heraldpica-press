@@ -1,0 +1,24 @@
+# Future LumaLeaf Press project manifest draft.
+# The current renderer still uses the legacy workspace layout.
+
+[project]
+name = "basic-classic-book"
+template = "../templates/classic-threadbound"
+
+[source]
+book_id = "01"
+text_dir = "../books/01/text"
+cover = "../books/01/cover.jpg"
+
+[fonts]
+text = "../fonts/HanaMinA.ttf"
+fallback = ["../fonts/HanaMinB.ttf", "../fonts/qiji-combo.ttf"]
+logo = "../fonts/qiji-combo.ttf"
+
+[output]
+dir = "output"
+format = "pdf"
+compress = false
+
+[render]
+try_st = true

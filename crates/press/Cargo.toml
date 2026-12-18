@@ -1,0 +1,17 @@
+[package]
+name = "press"
+version = "0.1.0"
+edition = "2024"
+default-run = "press"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4", features = ["derive"] }
+engine = { path = "../engine" }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+lopdf = "0.35"
+model = { path = "../model" }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,76 @@
+# LumaLeaf Press template rules.
+# Derived from a real printed edition half-page (12 columns x 20 characters, see README.md).
+# The plate file owns page geometry; this file documents typography, punctuation
+# and the center strip decorations that the structured renderer applies.
+
+[template]
+id = "shuowen-jichuan"
+name = "Shuowen Jichuan 12x20"
+version = 1
+plate = "plate.toml"
+preview = "preview.toml"
+
+[page]
+width = 5944
+height = 5422
+background = "paper"
+
+[typography.text]
+font_role = "text"
+size = 168
+color = "black"
+
+[typography.comment]
+font_role = "comment"
+size = 112
+color = "black"
+
+[typography.title]
+font_role = "text"
+size = 96
+color = "black"
+anchor = "center-spine"
+
+[typography.pager]
+font_role = "text"
+size = 80
+color = "black"
+anchor = "center-spine"
+
+[punctuation]
+inline = "、，。：；！？"
+inline_size = 0.9
+inline_x = 0.5
+inline_y = 0.12
+rotated = "「」『』〔〕…"
+rotated_size = 0.78
+rotated_x = 0.3
+rotated_y = 0.5
+comment_inline = "、，。：；！？"
+comment_inline_size = 0.75
+comment_inline_x = 0.78
+comment_inline_y = 0.1
+comment_rotated = "「」『』〔〕…"
+comment_rotated_size = 0.78
+comment_rotated_x = 0.18
+comment_rotated_y = 0.5
+normalize_period = true
+normalize_filter = "、，。：；！？〔〕「」『』"
+period_color = "black"
+
+[decorations.border]
+# Documentation only: the rendered border is the `frame-border` plate layer,
+# so the two must stay in sync (26 px, single rule).
+kind = "single"
+outer_width = 26
+inner_width = 0
+color = "black"
+
+[decorations.fish_tail]
+kind = "black"
+top_y = 2046
+bottom_y = 3892
+color = "black"
+center_line = false
+body_height = 50
+notch_height = 30

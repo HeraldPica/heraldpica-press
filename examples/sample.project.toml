@@ -1,0 +1,21 @@
+# Minimal project manifest for inspecting the kernel.
+#
+# `typeset` never loads fonts, so this sample runs on any machine. Rendering a
+# PDF needs the font named below (or your own): `render --project <this> --dry-run`
+# validates the plan without touching fonts.
+
+[project]
+name = "sample"
+template = "../templates/classic-threadbound"
+
+[source]
+book_id = "sample"
+text_dir = "sample-text"
+
+[fonts]
+text = "fonts-not-bundled.ttf"
+
+[output]
+dir = "output"
+format = "pdf"
+compress = false

@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "crates/model",
+    "crates/engine",
+    "crates/press",
+]
+default-members = ["crates/press"]
+resolver = "2"

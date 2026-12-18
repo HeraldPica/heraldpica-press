@@ -1,0 +1,148 @@
+# Editable baseplate for the classic-threadbound template.
+
+[plate]
+id = "classic-threadbound"
+name = "Classic Threadbound Baseplate"
+version = 1
+
+[page]
+width = 2480
+height = 1860
+unit = "px"
+bleed = 0
+
+[safe_area]
+top = 200
+bottom = 50
+left = 50
+right = 50
+
+[background]
+color = "#f7f1e8"
+image = "assets/paper.jpg"
+
+[[layers]]
+id = "outer-border"
+kind = "border"
+x = 35
+y = 35
+width = 2410
+height = 1640
+color = "black"
+line_width = 10
+
+[[layers]]
+id = "inner-border"
+kind = "border"
+x = 45
+y = 45
+width = 2390
+height = 1620
+color = "black"
+line_width = 1
+
+[[layers]]
+id = "fish-tail-top"
+kind = "ornament"
+x = 1200
+y = 450
+width = 80
+height = 80
+color = "black"
+
+[[layers]]
+id = "fish-leaf-top-left"
+kind = "image"
+image = "assets/leaf-top-left.png"
+x = 1185
+y = 1360
+width = 43
+height = 43
+
+[[layers]]
+id = "fish-leaf-top-right"
+kind = "image"
+image = "assets/leaf-top-right.png"
+x = 1252
+y = 1360
+width = 43
+height = 43
+
+[[layers]]
+id = "fish-tail-bottom"
+kind = "ornament"
+x = 1200
+y = 1550
+width = 80
+height = 80
+color = "black"
+
+[[layers]]
+id = "fish-leaf-bottom-left"
+kind = "image"
+image = "assets/leaf-bottom-left.png"
+x = 1185
+y = 317
+width = 43
+height = 43
+
+[[layers]]
+id = "fish-leaf-bottom-right"
+kind = "image"
+image = "assets/leaf-bottom-right.png"
+x = 1252
+y = 317
+width = 43
+height = 43
+
+[[layers]]
+id = "center-logo"
+kind = "image"
+image = "assets/logo.png"
+x = 1257
+y = 50
+width = 26
+height = 117
+
+[[frames]]
+id = "main-text"
+kind = "text-flow"
+x = 50
+y = 50
+width = 2380
+height = 1610
+role = "text"
+direction = "vertical-rtl"
+columns = 24
+rows = 30
+center_gap = 120
+row_offset = 10
+
+[[frames]]
+id = "title-spine"
+kind = "text-line"
+x = 1160
+y = 0
+width = 160
+height = 1280
+role = "title"
+direction = "vertical-rtl"
+
+[[frames]]
+id = "comment-band"
+kind = "comment-flow"
+x = 50
+y = 50
+width = 2380
+height = 320
+role = "comment"
+direction = "vertical-rtl"
+
+[[frames]]
+id = "pager"
+kind = "page-number"
+x = 1160
+y = 500
+width = 160
+height = 50
+role = "pager"

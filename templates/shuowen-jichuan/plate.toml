@@ -1,0 +1,92 @@
+# Editable baseplate for the shuowen-jichuan template.
+#
+# Geometry source: reference page (a real printed edition spread).
+# The visible half-page frame measures 12 columns x 20 characters; the center strip
+# behind the fold measures about 260 px. Everything below is expressed in the
+# source scan's pixel scale so the plate can be re-measured against the photo.
+
+[plate]
+id = "shuowen-jichuan"
+name = "Shuowen Jichuan 12x20 Baseplate"
+version = 1
+
+[page]
+width = 5944
+height = 5422
+unit = "px"
+bleed = 0
+
+[safe_area]
+top = 1266
+bottom = 666
+left = 226
+right = 226
+
+[background]
+# Colour sampled from the photo's paper; the texture is procedural (assets/paper.jpg,
+# half page size, stretched to the page by the structured renderer).
+color = "#e7e0cf"
+image = "assets/paper.jpg"
+
+# page border: one thick rule, 26 px (measured 25-27 px on the scan).
+# stroke_rect centres the stroke on the path, so the path is inset by 13 px.
+[[layers]]
+id = "frame-border"
+kind = "border"
+x = 213
+y = 653
+width = 5518
+height = 3516
+color = "black"
+line_width = 26
+
+# center strip left boundary. The right boundary is already drawn by the grid's
+# column rules line at the last right-half column, so only the other side needs a rule.
+[[layers]]
+id = "banxin-left-rule"
+kind = "rule"
+x = 2842
+y = 666
+width = 0
+height = 3490
+color = "black"
+line_width = 1
+
+# 24 columns across the whole spread: 12 per half-page, 20 characters per column.
+# usable width = 5492 - 260 = 5232 -> 5232 / 24 = 218 px per column.
+# cell height = 3490 / 20 = 174.5 px.
+[[frames]]
+id = "main-text"
+kind = "text-flow"
+x = 226
+y = 666
+width = 5492
+height = 3490
+role = "text"
+direction = "vertical-rtl"
+columns = 24
+rows = 20
+center_gap = 260
+row_offset = 12
+
+# center strip book title: starts 66 px below the upper fish tail.
+[[frames]]
+id = "title-spine"
+kind = "text-line"
+x = 2842
+y = 2510
+width = 260
+height = 720
+role = "title"
+direction = "vertical-rtl"
+
+# center strip page number: directly below the title, stacked vertically.
+[[frames]]
+id = "pager"
+kind = "page-number"
+x = 2842
+y = 2262
+width = 260
+height = 180
+role = "pager"
+direction = "vertical-rtl"
